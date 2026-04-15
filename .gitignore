@@ -1,4 +1,4 @@
-node_modules
+**/node_modules
 cache
 artifacts
 ignition/deployments
@@ -6,4 +6,6 @@ coverage
 coverage.json
 typechain-types
 *.tsbuildinfo
-.env
+**/.env
+*.log
+**/dist
